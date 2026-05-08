@@ -1,0 +1,14 @@
+*{
+    margin: 20px;
+}
+.container {
+    display: inline-block;
+}
+
+body{
+    background-color: antiquewhite;
+}
+.text {
+    
+    font-family: 'Courier New', Courier, monospace;
+}

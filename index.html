@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flowers & Letters</title>
+    <link rel="stylesheet" href="style2.css">
+
+</head>
+<body>
+    <nav class="navbar">
+    <h1>Plawers and Letters</h1>
+        <a href="#" class="logo"></a>
+        <div class="nav-links">
+            <ul>
+                <li class="active"><a href="FirstLetter.html">First Letter</a></li>
+                <li class="active"><a href="SecondLetter.html">Second Letter</a></li>
+                <li class="active2"><a href="/flowers/css/flower.html">Plawers</a></li>
+                <li class="active2"><a href="YapYap.html">More Yapping...</a></li>
+            </ul>
+        </div>
+
+<img src="img/hamburger.png" alt="A menu bar" class="menu-hamburger">
+    </nav>
+    <header></header>
+    
+</body>
+<script>
+    const menuHamburger = document.querySelector(".menu-hamburger")
+        const navLinks = document.querySelector(".nav-links")
+ 
+        menuHamburger.addEventListener('click',()=>{
+        navLinks.classList.toggle('mobile-menu')
+        })
+</script>
+</html>
